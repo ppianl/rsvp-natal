@@ -166,8 +166,8 @@
     ctx.fillText(ev.ticketOrgLine2 || 'JAKARTA', W / 2, 182);
 
     ctx.fillStyle = '#060E20';
-    ctx.font = '700 72px "Cinzel Decorative", Georgia, serif';
-    drawSpacedCenteredText(ctx, ev.title || 'MIRACLE', W / 2, 260, 5);
+    ctx.font = '400 84px "BRAND", "Bodoni Moda", Georgia, serif';
+    drawSpacedCenteredText(ctx, ev.title || 'MIRACLE', W / 2, 262, 2);
 
     ctx.fillStyle = '#9E7D28';
     ctx.font = 'italic 600 32px "Cormorant Garamond", Georgia, serif';
