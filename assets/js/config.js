@@ -35,7 +35,7 @@ window.EVENT_CONFIG = {
     ],
     // Opsional: letakkan file MP3 di assets/audio/bg-music.mp3 jika ingin lagu sendiri.
     // Jika kosong / file tidak ada, sistem otomatis memakai Web Audio API Celestial Ambient Pad.
-    musicUrl: ""
+    musicUrl: "assets/js/music.mp3"
   },
 
   // === DATABASE SPREADSHEET ===
