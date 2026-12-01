@@ -1,0 +1,14 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Backup / temporary files
+*.log
+*.tmp
+*.bak
+
+# Local Laragon CSV backup (production uses Google Sheets)
+data/database_tamu.csv
