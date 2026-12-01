@@ -55,6 +55,6 @@ window.EVENT_CONFIG = {
     localApiUrl: "api/spreadsheet.php",
 
     // PIN untuk membuka halaman scanner/panitia
-    adminPin: "2026"
+    adminPin: "1111"
   }
 };
